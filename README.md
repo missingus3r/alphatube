@@ -1,10 +1,10 @@
-# AA Tube
+# AlphaTube
 
 YouTube en la pantalla de Android Auto, con tu cuenta de Google, para ver videos con el auto estacionado.
 *YouTube on the Android Auto screen, signed in with your Google account, for use while parked.*
 
 > Proyecto personal, no oficial. No está afiliado a Google, YouTube ni Android Auto.
-> Hermano: **[AA Disney](https://github.com/missingus3r/aa-disney)** (Disney+ en Android Auto), hecho a
+> Hermano: **[AlphaDisney](https://github.com/missingus3r/alphadisney)** (Disney+ en Android Auto), hecho a
 > partir de este mismo código.
 
 > [!IMPORTANT]
@@ -44,8 +44,8 @@ YouTube en la pantalla de Android Auto, con tu cuenta de Google, para ver videos
 1. Compilar: `./gradlew assembleDebug` (queda en `app/build/outputs/apk/debug/`).
 2. Instalar el APK en el teléfono (`adb install app-debug.apk`, o copiándolo).
 3. Activar **Fuentes desconocidas** en Android Auto (ver [abajo](#activar-fuentes-desconocidas)).
-4. Abrir **AA Tube en el teléfono** e iniciar sesión en Google.
-5. En el auto, AA Tube aparece en el lanzador de Android Auto (si no, agregarla desde
+4. Abrir **AlphaTube en el teléfono** e iniciar sesión en Google.
+5. En el auto, AlphaTube aparece en el lanzador de Android Auto (si no, agregarla desde
    Android Auto → Personalizar selector).
 
 ## Activar fuentes desconocidas
@@ -85,7 +85,7 @@ Para probar sin auto se puede usar el
 
 ## Ver también
 
-- [AA Disney](https://github.com/missingus3r/aa-disney): Disney+ en Android Auto.
+- [AlphaDisney](https://github.com/missingus3r/alphadisney): Disney+ en Android Auto.
 
 ## Tests
 

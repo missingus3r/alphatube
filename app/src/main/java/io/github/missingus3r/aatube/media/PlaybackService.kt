@@ -76,7 +76,7 @@ class PlaybackService : Service() {
         )
         return NotificationCompat.Builder(this, CHANNEL)
             .setSmallIcon(R.drawable.ic_app)
-            .setContentTitle(title.ifBlank { "AA Tube" })
+            .setContentTitle(title.ifBlank { "AlphaTube" })
             .setContentText("YouTube")
             .setContentIntent(open)
             .setOngoing(true)

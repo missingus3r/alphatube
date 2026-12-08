@@ -11,7 +11,7 @@
     <uses-feature android:name="android.hardware.gamepad" android:required="false" />
 
     <application
-        android:label="AA Tube"
+        android:label="AlphaTube"
         android:icon="@drawable/ic_app"
         android:appCategory="game"
         android:theme="@style/Theme.AppCompat.DayNight.NoActionBar">
@@ -31,7 +31,7 @@
         <activity
             android:name=".car.CarActivity"
             android:exported="true"
-            android:label="AA Tube"
+            android:label="AlphaTube"
             android:launchMode="singleTask"
             android:taskAffinity="io.github.missingus3r.aatube.car"
             android:theme="@style/Theme.AppCompat.NoActionBar"

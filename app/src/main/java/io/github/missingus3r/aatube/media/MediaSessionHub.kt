@@ -12,7 +12,7 @@ import io.github.missingus3r.aatube.player.PlayerControls
 /** Recibe los botones del volante y publica el video actual en la tarjeta de medios. */
 class MediaSessionHub(ctx: Context, private val controls: PlayerControls) {
     private val dispatcher = MediaDispatcher(controls)
-    private val session = MediaSessionCompat(ctx, "AATube").apply {
+    private val session = MediaSessionCompat(ctx, "AlphaTube").apply {
         setCallback(object : MediaSessionCompat.Callback() {
             override fun onPlay() = dispatcher.dispatch("play")
             override fun onPause() = dispatcher.dispatch("pause")
