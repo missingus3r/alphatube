@@ -6,11 +6,25 @@
     android:background="#000000"
     android:orientation="horizontal">
 
-    <org.mozilla.geckoview.GeckoView
-        android:id="@+id/gecko"
+    <!-- La página y, debajo, el teclado propio del auto (oculto hasta que se toca un campo). -->
+    <LinearLayout
         android:layout_width="0dp"
         android:layout_height="match_parent"
-        android:layout_weight="1" />
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <org.mozilla.geckoview.GeckoView
+            android:id="@+id/gecko"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <FrameLayout
+            android:id="@+id/keyboard"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:visibility="gone" />
+    </LinearLayout>
 
     <!-- La pantalla del auto es ancha y baja: los controles van en una columna al costado. -->
     <LinearLayout
